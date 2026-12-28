@@ -27,7 +27,7 @@ const experiences = [
     role: "Software Engineer",
     org: "Freelance",
     period: "2024-present",
-    href: "https://kodro.cloud/",
+    href: "https://kodro.id/",
   },
   {
     role: "Project Manager",
@@ -321,7 +321,7 @@ export default function Home() {
               <EnvelopeIcon className="h-4 w-4" />
             </a>
             <a
-              href="https://kodro.cloud"
+              href="https://kodro.id"
               target="_blank"
               rel="noreferrer"
               className="inline-flex h-12 shrink-0 items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-6 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:border-[#d6c6a8] hover:bg-[#d6c6a8] hover:text-[#161513] focus:outline-none focus:ring-4 focus:ring-white/25"
